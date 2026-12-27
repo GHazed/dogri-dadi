@@ -4,6 +4,8 @@ Short daily Dogri lessons, guided by a grandmother you don't want to disappoint.
 
 **Play it live:** https://ghazed.github.io/dogri-dadi/
 
+**Full source:** download `dogri-dadi-source.zip`, unzip it and run `start.bat`.
+
 Theme: **Build something for Jammu**. The pitch is in [PITCH.md](PITCH.md).
 
 ## Run it
@@ -52,7 +54,7 @@ Her praise and scolding are `voice/praise-1.mp3` to `-3` and `voice/scold-1.mp3`
 `python tools/build_web.py` makes a `web/` folder with the same app and no server. Each visitor's streak stays in their own browser. It holds only the lessons, drawings and Dadi's clips: no learners, elders' recordings or keys.
 
 - **Claude link:** https://claude.ai/artifact/PR4T44Z2SL6q45ooLEkoFA. It is private until its owner shares it. The microphone is off there, so visitors tap to wake Dadi.
-- **GitHub Pages:** https://ghazed.github.io/dogri-dadi/. The `index.html`, `app.js`, `api.js`, `opening.js`, `style.css`, `content.json` and `icon.svg` in the root of this repository are that build. They share the `voice/` and `avatar/` folders.
+- **GitHub Pages:** https://ghazed.github.io/dogri-dadi/. The root `index.html` is the whole app in one file, made by `tools/build_single.py`.
 - **Any static host with HTTPS** (Netlify, Firebase Hosting, GitHub Pages): upload the contents of `web/`. The microphone should work there, including on phones.
 
 Run the build again after changing the app, then upload the new files.
