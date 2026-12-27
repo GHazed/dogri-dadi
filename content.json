@@ -1,0 +1,426 @@
+{
+ "course": [
+  {
+   "id": "u1",
+   "color": "red",
+   "title": "Meet someone",
+   "goal": "Greet people, share your name and say goodbye",
+   "lessons": [
+    {
+     "id": "u1-l1",
+     "title": "Say hello",
+     "items": [
+      "namaste",
+      "pairipe",
+      "shukriya",
+      "khara-phi"
+     ]
+    },
+    {
+     "id": "u1-l2",
+     "title": "How are you?",
+     "items": [
+      "haal",
+      "haal-formal",
+      "khara"
+     ]
+    },
+    {
+     "id": "u1-l3",
+     "title": "Share your name",
+     "items": [
+      "naam-puchho",
+      "naam",
+      "samajh"
+     ]
+    },
+    {
+     "id": "u1-l4",
+     "title": "Dadi's test",
+     "review": true,
+     "items": [
+      "namaste",
+      "pairipe",
+      "shukriya",
+      "khara-phi",
+      "haal",
+      "haal-formal",
+      "khara",
+      "naam-puchho",
+      "naam",
+      "samajh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "color": "green",
+   "title": "Count to ten",
+   "goal": "Use the numbers one to ten",
+   "lessons": [
+    {
+     "id": "u2-l1",
+     "title": "One to five",
+     "items": [
+      "n1",
+      "n2",
+      "n3",
+      "n4",
+      "n5"
+     ]
+    },
+    {
+     "id": "u2-l2",
+     "title": "Six to ten",
+     "items": [
+      "n6",
+      "n7",
+      "n8",
+      "n9",
+      "n10"
+     ]
+    },
+    {
+     "id": "u2-l3",
+     "title": "Number test",
+     "review": true,
+     "items": [
+      "n1",
+      "n2",
+      "n3",
+      "n4",
+      "n5",
+      "n6",
+      "n7",
+      "n8",
+      "n9",
+      "n10"
+     ]
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "id": "namaste",
+   "cat": "greet",
+   "dogri": "नमस्ते",
+   "roman": "namaste",
+   "en": "Hello",
+   "clip": "voice/namaste.mp3"
+  },
+  {
+   "id": "pairipe",
+   "cat": "greet",
+   "dogri": "पैरिपे",
+   "roman": "pairipe",
+   "en": "I touch your feet",
+   "clip": "voice/pairipe.mp3"
+  },
+  {
+   "id": "haal",
+   "cat": "greet",
+   "dogri": "केह् हाल ऐ?",
+   "roman": "keh haal ai?",
+   "en": "How are you? (informal)",
+   "clip": "voice/haal.mp3"
+  },
+  {
+   "id": "haal-formal",
+   "cat": "greet",
+   "dogri": "तुं'दा केह् हाल ऐ?",
+   "roman": "tunda keh haal ai?",
+   "en": "How are you? (formal)",
+   "clip": "voice/haal-formal.mp3"
+  },
+  {
+   "id": "khara",
+   "cat": "greet",
+   "dogri": "अ'ऊं खरा आं।",
+   "roman": "a'oon khara aan",
+   "en": "I am fine",
+   "clip": "voice/khara.mp3"
+  },
+  {
+   "id": "shukriya",
+   "cat": "greet",
+   "dogri": "शुक्रिया",
+   "roman": "shukriya",
+   "en": "Thank you / thanks",
+   "clip": "voice/shukriya.mp3"
+  },
+  {
+   "id": "maaf",
+   "cat": "greet",
+   "dogri": "मिगी माफ करेओ।",
+   "roman": "migi maaf kareo",
+   "en": "I am sorry / sorry",
+   "clip": null
+  },
+  {
+   "id": "khara-phi",
+   "cat": "greet",
+   "dogri": "खरा फ्ही",
+   "roman": "khara phi",
+   "en": "Bye / goodbye",
+   "clip": "voice/khara-phi.mp3"
+  },
+  {
+   "id": "naam-puchho",
+   "cat": "intro",
+   "dogri": "तुं'दा केह् नांऽ ऐ?",
+   "roman": "tunda keh naan ai?",
+   "en": "What is your name",
+   "clip": "voice/naam-puchho.mp3"
+  },
+  {
+   "id": "naam",
+   "cat": "intro",
+   "dogri": "मेरा नांऽ ... ऐ।",
+   "roman": "mera naan ... ai",
+   "en": "My name is ...",
+   "clip": "voice/naam.mp3"
+  },
+  {
+   "id": "dogri-nei",
+   "cat": "intro",
+   "dogri": "मिगी डोगरी नेईं औंदी ऐ।",
+   "roman": "migi dogri neyin aundi ai",
+   "en": "I can't speak Dogri",
+   "clip": null
+  },
+  {
+   "id": "samajh",
+   "cat": "intro",
+   "dogri": "मिगी समझ नेईं लग्गी।",
+   "roman": "migi samajh neyin laggi",
+   "en": "I don't understand",
+   "clip": "voice/samajh.mp3"
+  },
+  {
+   "id": "n1",
+   "cat": "numbers",
+   "dogri": "इक",
+   "roman": "ik",
+   "en": "One",
+   "clip": "voice/n1.mp3"
+  },
+  {
+   "id": "n2",
+   "cat": "numbers",
+   "dogri": "दो",
+   "roman": "do",
+   "en": "Two",
+   "clip": "voice/n2.mp3"
+  },
+  {
+   "id": "n3",
+   "cat": "numbers",
+   "dogri": "त्रै",
+   "roman": "trai",
+   "en": "Three",
+   "clip": "voice/n3.mp3"
+  },
+  {
+   "id": "n4",
+   "cat": "numbers",
+   "dogri": "चार",
+   "roman": "chaar",
+   "en": "Four",
+   "clip": "voice/n4.mp3"
+  },
+  {
+   "id": "n5",
+   "cat": "numbers",
+   "dogri": "पंज",
+   "roman": "panj",
+   "en": "Five",
+   "clip": "voice/n5.mp3"
+  },
+  {
+   "id": "n6",
+   "cat": "numbers",
+   "dogri": "छे",
+   "roman": "chhe",
+   "en": "Six",
+   "clip": "voice/n6.mp3"
+  },
+  {
+   "id": "n7",
+   "cat": "numbers",
+   "dogri": "सत्त",
+   "roman": "satt",
+   "en": "Seven",
+   "clip": "voice/n7.mp3"
+  },
+  {
+   "id": "n8",
+   "cat": "numbers",
+   "dogri": "अट्ठ",
+   "roman": "atth",
+   "en": "Eight",
+   "clip": "voice/n8.mp3"
+  },
+  {
+   "id": "n9",
+   "cat": "numbers",
+   "dogri": "नौ",
+   "roman": "nau",
+   "en": "Nine",
+   "clip": "voice/n9.mp3"
+  },
+  {
+   "id": "n10",
+   "cat": "numbers",
+   "dogri": "दस",
+   "roman": "das",
+   "en": "Ten",
+   "clip": "voice/n10.mp3"
+  },
+  {
+   "id": "paani",
+   "cat": "home",
+   "dogri": "पानी",
+   "roman": "paani",
+   "en": "Water",
+   "clip": null
+  },
+  {
+   "id": "chaul",
+   "cat": "home",
+   "dogri": "चौल",
+   "roman": "chaul",
+   "en": "Rice",
+   "clip": null
+  },
+  {
+   "id": "aanda",
+   "cat": "home",
+   "dogri": "आंडा",
+   "roman": "aanda",
+   "en": "Egg",
+   "clip": null
+  },
+  {
+   "id": "sabji",
+   "cat": "home",
+   "dogri": "सबजी",
+   "roman": "sabji",
+   "en": "Vegetables / vegetable",
+   "clip": null
+  },
+  {
+   "id": "phal",
+   "cat": "home",
+   "dogri": "फल",
+   "roman": "phal",
+   "en": "Fruit / fruits",
+   "clip": null
+  },
+  {
+   "id": "mathai",
+   "cat": "home",
+   "dogri": "मठेआई",
+   "roman": "matheaai",
+   "en": "Sweets / dessert",
+   "clip": null
+  },
+  {
+   "id": "nhaari",
+   "cat": "home",
+   "dogri": "न्हारी",
+   "roman": "nhaari",
+   "en": "Breakfast",
+   "clip": null
+  },
+  {
+   "id": "byaali",
+   "cat": "home",
+   "dogri": "ब्याली",
+   "roman": "byaali",
+   "en": "Dinner",
+   "clip": null
+  },
+  {
+   "id": "ghar",
+   "cat": "home",
+   "dogri": "घर",
+   "roman": "ghar",
+   "en": "House / home",
+   "clip": null
+  },
+  {
+   "id": "haan",
+   "cat": "small",
+   "dogri": "हां",
+   "roman": "haan",
+   "en": "Yes",
+   "clip": null
+  },
+  {
+   "id": "nei",
+   "cat": "small",
+   "dogri": "नेईं",
+   "roman": "neyin",
+   "en": "No",
+   "clip": null
+  },
+  {
+   "id": "hirakh",
+   "cat": "small",
+   "dogri": "हिरख",
+   "roman": "hirakh",
+   "en": "Love",
+   "clip": null
+  },
+  {
+   "id": "gaas",
+   "cat": "small",
+   "dogri": "गास",
+   "roman": "gaas",
+   "en": "Sky",
+   "clip": null
+  },
+  {
+   "id": "keh",
+   "cat": "small",
+   "dogri": "केह्",
+   "roman": "keh",
+   "en": "What",
+   "clip": null
+  },
+  {
+   "id": "kun",
+   "cat": "small",
+   "dogri": "कु'न",
+   "roman": "ku'n",
+   "en": "Who",
+   "clip": null
+  },
+  {
+   "id": "ki",
+   "cat": "small",
+   "dogri": "की",
+   "roman": "kee",
+   "en": "Why",
+   "clip": null
+  },
+  {
+   "id": "din",
+   "cat": "small",
+   "dogri": "दिन",
+   "roman": "din",
+   "en": "Day",
+   "clip": null
+  },
+  {
+   "id": "raat",
+   "cat": "small",
+   "dogri": "रात",
+   "roman": "raat",
+   "en": "Night",
+   "clip": null
+  }
+ ]
+}
